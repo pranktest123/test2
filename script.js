@@ -33,8 +33,8 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', forcePlayAudio, { passive: true });
     window.addEventListener('mousemove', forcePlayAudio);
 
-    // Countdown Timer Logic (April 8, 2026)
-    const deadline = new Date("April 8, 2027 23:15:59").getTime();
+    // Countdown Timer Logic (April 8, 2027)
+    const deadline = new Date("2027-04-08T23:15:59Z").getTime();
     const timerElement = document.getElementById('countdown-timer');
 
     function updateTimer() {
