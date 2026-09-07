@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('mousemove', forcePlayAudio);
 
     // Countdown Timer Logic (April 8, 2026)
-    const deadline = new Date("April 8, 2026 23:15:59").getTime();
+    const deadline = new Date("April 8, 2027 23:15:59").getTime();
     const timerElement = document.getElementById('countdown-timer');
 
     function updateTimer() {
